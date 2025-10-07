@@ -3,9 +3,9 @@
 void main ()
 {
 
-    int Max = INT_MIN;
-    int SecMax = INT_MIN;
-    int ThirdMax = INT_MIN;
+    int max = INT_MIN;
+    int sec_max = INT_MIN;
+    int third_max = INT_MIN;
     int a[] = {9,7,5,8,3,8,8,7,7,9,4,6,1,9,2,1,3,1};
     int n = sizeof(a)/sizeof(a[0]);
     
