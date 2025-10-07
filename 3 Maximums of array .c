@@ -10,23 +10,23 @@ void main ()
     int n = sizeof(a)/sizeof(a[0]);
     
     for(int i=0;i<n;i++){
-        if(a[i] > Max )
+        if(a[i] > max )
         {    
-            ThirdMax = SecMax;
-            SecMax = Max;
-            Max = a[i];
+            third_max = sec_max;
+            sec_max = max;
+            max = a[i];
         }
-        else if(Max > a[i] && a[i] > SecMax)
+        else if(max > a[i] && a[i] > sec_max)
         {
-           ThirdMax = SecMax;
-           SecMax = a[i];
+           third_max = sec_max;
+           sec_max = a[i];
         }
-        else if(SecMax > a[i] && a[i] > ThirdMax)
+        else if(sec_max > a[i] && a[i] > third_max)
         { 
-            ThirdMax = a[i];
+            third_max = a[i];
         }
     }
-    printf("Maximum: %d\n",Max);
-    printf("Second Maximum: %d\n",SecMax);
-    printf("Third Maximum : %d",ThirdMax);
+    printf("Maximum: %d\n",max);
+    printf("Second Maximum: %d\n",sec_max);
+    printf("Third Maximum : %d",third_max);
 }
